@@ -1,0 +1,106 @@
+html {
+  font-size: 10px;
+  background: url("./background.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+html::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.keys {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-block: 8rem;
+}
+
+.key {
+  border: 0.4rem solid#ffc600;
+  border-radius: 0.5rem;
+  font-size: 1.5rem;
+  padding: 1rem 1rem;
+  width: 10rem;
+  margin-inline: auto;
+  transition: all 0.07s ease;
+  text-align: center;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  text-shadow: 0 0 0.5rem black;
+}
+
+.playing {
+  transform: scale(1.1);
+  border-color: gold;
+  box-shadow: 0 0 2rem gold;
+}
+
+kbd {
+  display: block;
+  font-size: 4rem;
+}
+
+.sound {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #ffc600;
+}
+label {
+  font-size: 2rem;
+  color: aliceblue;
+  padding: 1rem;
+}
+input[type="range"] {
+  accent-color: gold;
+  width: 25rem;
+}
+.volume-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.my-footer {
+  font-size: 2rem;
+  margin-top: 2.5rem;
+  text-align: center;
+  padding: 1rem;
+  background-color: #000000;
+  color: #ffffff;
+}
+.my-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+.my-footer .bold-link {
+  font-weight: 800;
+}
+
+@media (min-width: 768px) {
+  .keys {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-block: 8rem;
+  }
+}
